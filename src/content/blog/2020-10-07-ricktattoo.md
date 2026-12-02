@@ -1,23 +1,15 @@
 ---
-title: "Rick, Tattoo-moi s'il te plaît!"
-pubDate: 2020-10-07T00:00:00
-category: "Rencontres"
-excerpt: "Ricardo le tatoueur: d'autodidacte à artiste mondial, avec sarcasmes et passion à revendre."
+title: Rick, Tattoo-moi s'il te plaît!
+pubDate: 2020-10-07T00:00:00Z
+category: Rencontres
+excerpt: "Ricardo le tatoueur: d'autodidacte à artiste mondial, avec sarcasmes
+  et passion à revendre."
 ---
-
 7 octobre 2020
 
-/
+*Pensée spéciale pour toute la bande du LCC et du St. Jo. Oui, ça m’arrive encore de penser à vous! &lt;3*
 
-0 comments
-
-Rick, tattoo-moi s’il te plaît!
-
-Pensée spéciale pour toute la bande du LCC et du St. Jo. Oui, ça m’arrive encore de penser à vous! <3
-
-Mon corps est mon journal et mes tatouages sont mon histoire.
-
-Johnny Depp
+**Mon corps est mon journal et mes tatouages sont mon histoire. Johnny Depp**
 
 Ricardo Barbe et moi, on a cette amitié un peu spéciale qui est basée sur les sarcasmes et le badinage. On se voit très rarement, mais immanquablement, il répond avec ironie à mes vannes, et je lui rends la pareille. Salty West est la parfaite excuse pour aller prendre des nouvelles … et me faire un nouveau tatouage !
 
@@ -27,7 +19,7 @@ Quoi d
 
 neuf ?
 
-Du parking devant le St Mary’s Court sur la Route Royale de Flic-en-Flac, j’entends le grésillement des aiguilles, c’est comme ça que je sais que le maître est à l’oeuvre ! J’emprunte l’escalier où des images de magnifiques corps tatoués sont placardés aux murs et pousse la porte du studio. « Bonjour ! Ça va ? » m’accueille-t-il en me lançant un regard au-dessus de ses verres. En finissant son oeuvre il me propose une tasse de café, en précisant: « Ce n’est pas une plaisanterie ! » Je vais finir l’aventure Salty West en overdose de café, alors je décline poliment.
+Du parking devant le St Mary’s Court sur la Route Royale de Flic-en-Flac, j’entends le grésillement des aiguilles, c’est comme ça que je sais que le maître est à l’oeuvre ! J’emprunte l’escalier où des images de magnifiques corps tatoués sont placardés aux murs et pousse la porte du studio. «&nbsp;Bonjour ! Ça va ?&nbsp;» m’accueille-t-il en me lançant un regard au-dessus de ses verres. En finissant son oeuvre il me propose une tasse de café, en précisant: «&nbsp;Ce n’est pas une plaisanterie !&nbsp;» Je vais finir l’aventure Salty West en overdose de café, alors je décline poliment.
 
 Une fois qu’il a raccompagné son client, je le suis dans son bureau où nous commençons par échanger des nouvelles et évoquer les vieux souvenirs. Les dates deviennent floues, donc pour nous situer, nous nous référons à l’époque où il était guitariste, et qu’avec ma bande de copines, on allait voir répéter ‘les garçons’ dans la cave du Saint-Joseph :
 
@@ -59,7 +51,7 @@ T’étais où quand je t’ai perdu de vue ?
 
 J’ai perdu la trace de Ricardo pendant une bonne dizaine d’années, c’était après le collège quand la bande s’est plus ou moins dissoute alors que nous nous éparpillions dans différentes écoles dans le monde… Un monde où les réseaux sociaux s’appelaient bureau de poste et téléphone fixe ! Deux questions s’imposaient : qu’est-il devenu après le HSC ? Et comment est-il entré en collision avec le monde du tatouage ?
 
-« J’étais graphic designer » et comme il gravitait perpétuellement autour du monde de l’art, il explique : « À l’école je participais déjà à des concours de fresques, j’aidais à la confection des décors de théâtre. J’ai toujours été un touche-à-tout, et j’ai commencé à faire des soirées
+«&nbsp;J’étais graphic designer&nbsp;» et comme il gravitait perpétuellement autour du monde de l’art, il explique : «&nbsp;À l’école je participais déjà à des concours de fresques, j’aidais à la confection des décors de théâtre. J’ai toujours été un touche-à-tout, et j’ai commencé à faire des soirées
 
 body painting
 
@@ -67,7 +59,7 @@ en boîte de nuit, ça a été un premier déclic ; j’ai aussi essayé le
 
 mehendi
 
-, comme si j’évoluais déjà autour du monde du tatouage sans le savoir, c’était comme une idée qui me trottait dans la tête! »
+, comme si j’évoluais déjà autour du monde du tatouage sans le savoir, c’était comme une idée qui me trottait dans la tête!&nbsp;»
 
 Tu n’as jamais été un bad boy
 
@@ -79,11 +71,11 @@ Il y a une espèce de réputation qui accompagne cet art…
 
 En effet, il y avait un certain tabou autour de cette pratique.
 
-Il se souvient qu’à l’époque il n’y avait officiellement qu’un tatoueur sur l’île et qu’il est allé à sa rencontre ; mais, même s’il en a reçu des encouragements, en terme de formation, il n’a pu compter que sur lui-même! « Tu sais, à l’époque internet était à ses balbutiements, il n’y avait presque pas d’infos, alors j’ai appris plus ou moins à l’instinct ! J’ai trouvé  un
+Il se souvient qu’à l’époque il n’y avait officiellement qu’un tatoueur sur l’île et qu’il est allé à sa rencontre ; mais, même s’il en a reçu des encouragements, en terme de formation, il n’a pu compter que sur lui-même! «&nbsp;Tu sais, à l’époque internet était à ses balbutiements, il n’y avait presque pas d’infos, alors j’ai appris plus ou moins à l’instinct ! J’ai trouvé  un
 
 starter kit
 
-d’occasion en Australie qui m’a coûté Rs. 30 000, j’avais 24 ans, et pas vraiment d’argent. J’ai pris mon premier emprunt à la banque alors que je touchais Rs. 3 000 par mois. Un cousin m’a ramené le colis, lequel était sans mode d’emploi ! Ça a été le parcours du combattant ! »
+d’occasion en Australie qui m’a coûté Rs. 30 000, j’avais 24 ans, et pas vraiment d’argent. J’ai pris mon premier emprunt à la banque alors que je touchais Rs. 3 000 par mois. Un cousin m’a ramené le colis, lequel était sans mode d’emploi ! Ça a été le parcours du combattant !&nbsp;»
 
 Tu étais tatoué ?
 
@@ -153,7 +145,7 @@ OK, alors… Moi je te vois comme un artiste…
 
 On me l’a dit plusieurs fois…
 
-C’est difficile de dire : « Je suis un artiste ? »
+C’est difficile de dire : «&nbsp;Je suis un artiste ?&nbsp;»
 
 Je trouve que c’est prétentieux !
 
