@@ -55,6 +55,7 @@ collections_config:
           disable_upload_file: false
           disable_direct_input: false
           disable_upload_file_in_file_browser: false
+          disable_file_actions_in_file_browser: false
           mime_type:
           accepts_mime_types:
           resize_style: contain
@@ -87,7 +88,7 @@ collections_config:
         comment: |-
           Main image for the article
 
-          ![](/uploads/img-8970.jpeg)
+          ![](/uploads/638d85ab-cd21-44f9-b76e-0a3fa8d69e36.png)
         cascade: true
     disable_add: false
     disable_add_folder: false
