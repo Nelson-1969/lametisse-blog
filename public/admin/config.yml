@@ -2,7 +2,7 @@ backend:
   name: git-gateway
   branch: main
 
-site_url: https://lametisse-blog.netlify.app
+site_url: https://fantastic-cave.cloudvent.net
 media_folder: public/images
 public_folder: /images
 
