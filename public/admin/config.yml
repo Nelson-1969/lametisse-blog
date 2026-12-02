@@ -1,6 +1,5 @@
 backend:
-  name: github
-  repo: Nelson-1969/lametisse-blog
+  name: git-gateway
   branch: main
 
 site_url: https://fantastic-cave.cloudvent.net
